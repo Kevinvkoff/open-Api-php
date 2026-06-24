@@ -11,7 +11,7 @@ include_once 'config.php';
 // 3. Récupération de la méthode HTTP
 $method = $_SERVER['REQUEST_METHOD'];
 
-// 4. Traitement des requêtes selon la méthode
+// 4. Traitement des requêtes selon la méthode     
 switch($method) {
     
     // ---- READ (Lire les données) ----
